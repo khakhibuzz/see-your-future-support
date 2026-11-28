@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · See Your Future</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav aria-label="Support navigation">
+    <a href="../">Support</a>
+    <a href="../privacy/" aria-current="page">Privacy policy</a>
+  </nav>
+  <main id="content">
+<header class="page-intro"><p class="eyebrow">Policy dated August 14, 2026 · Contact updated November 28, 2026</p><h1>Privacy for See Your Future</h1><p>We keep this deliberately simple: there is no account, advertising, analytics, or tracking; no advertising profile; and no sale of your personal information.</p></header>
+<div class="legal-content">
+<section><h2>What this policy covers</h2>
+<p>See Your Future has a public website and a native iPhone app. They are separate experiences, so the way each one handles information is described separately below.</p></section>
+
+<section><h2>The iPhone app</h2>
+<p>Templates can be used without an account. Template scripts and artwork are bundled with the app. When you first play a template, the iPhone synthesizes its narration locally with an ordinary system voice and caches it privately for offline playback. Saved templates, completed sessions, focus notes, and reflections stay in local app storage on your device.</p>
+<p>Personalization is optional and for adults only. Before each personalized request, the app asks the person to self-attest that they are at least 18 years old and the age of majority where they live. This is not an identity or age-verification process. Templates remain available without personalization. Before the app sends text, it shows a clear disclosure that names OpenAI and asks for affirmative consent. It sends the goals, life, vision, and story fields you choose to include only after you give that consent and tap Create. The request goes to our server, where OpenAI creates the requested script and narration. Focus notes, reflections, listening history, and saved favorites are not sent for personalization.</p>
+<p>The app does not create a cloud library for your saved experiences. A fixed-template narration cache stays in the app&#x27;s private storage until you remove the app. A generated narration is stored temporarily on your device while that experience is open. The app requests its deletion when you leave; if that cleanup is interrupted, a temporary copy can remain in the app&#x27;s cache until the app or iOS clears temporary storage. It is never added to a saved library. The app does not require an account and does not include advertising, analytics, tracking, purchases, or a web view.</p></section>
+
+<section><h2>The See Your Future website</h2>
+<p>The website&#x27;s ready-made guided experiences are spoken by the visitor&#x27;s browser or device when that feature is available. Voice availability and processing are determined by that browser or device; use the visible transcript if narration is unavailable. The optional personalized feature is for adults only. Before each personalized request, the visitor self-attests that they are at least 18 years old and the age of majority where they live; this is not an identity or age-verification process. If you use that feature, the details you enter are sent only after you choose to create a personalized visualization. OpenAI creates the requested script and narration through our server.</p>
+<p>We do not provide an account system or a cloud library. After a successful website personalization, the browser stores up to five recent visualizations—including the inputs, generated script, narration audio, voice choices, and reflections—in that browser&#x27;s IndexedDB storage. They are not synced to an account. This local copy is separate from OpenAI processing described below. Clearing the browser storage for <a href="https://www.seeyourfuture.life/">www.seeyourfuture.life</a> removes that local copy.</p></section>
+
+<section><h2>Server and provider retention</h2>
+<p>Our server uses OpenAI only in this first release. Google AI Studio code is retained for a future release but is not enabled. OpenAI script requests set <code>store: false</code> to avoid creating retrievable provider application state. This setting does not override OpenAI&#x27;s other retention, safety, or abuse-monitoring practices.</p>
+<p>OpenAI traffic sharing is enabled for this service. The optional personalized text you send to OpenAI, and its generated script, may be used by OpenAI to improve its models under that program. Consent is requested separately for every personalized request. You can stop future sharing by leaving the consent box unchecked; templates remain available. OpenAI&#x27;s own terms, privacy policies, and applicable legal obligations can also govern this processing. Do not enter sensitive personal information.</p></section>
+
+<section><h2>Support and local-data removal</h2>
+<p>Because See Your Future has no account or cloud library, clear the browser storage for <a href="https://www.seeyourfuture.life/">www.seeyourfuture.life</a> to remove its local website library, or remove the iPhone app to remove its local app data. For support or a privacy question, email <a href="mailto:khakhibuzz@gmail.com">khakhibuzz@gmail.com</a>.</p></section>
+
+<section><h2>Abuse prevention</h2>
+<p>When you submit a personalization request, our server uses the requesting IP address only to create a pseudonymous HMAC-derived per-IP rate-limit key, not the raw IP address. Cloudflare D1 uses that key only for a one-hour rate window. It also uses a one-way narration-grant pseudonym to enforce a 15-minute grant validity period and record whether the grant was consumed, plus a non-personal global daily provider-call counter. Expired guard rows are deleted when a later personalization request runs, so they can remain until that cleanup. The service does not retain raw personalized input, generated script, or audio in this database. These safeguards are not used to create a profile or personalize the app.</p></section>
+
+<section><h2>Guidance, not advice</h2>
+<p>See Your Future provides reflective guided audio. It is not medical, mental-health, legal, or financial advice; it is not a substitute for professional care; and it does not predict or guarantee outcomes.</p></section>
+</div>
+  </main>
+  <footer>GitHub Pages hosts these support and privacy pages. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></footer>
+</body>
+</html>
